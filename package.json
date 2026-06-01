@@ -1,0 +1,50 @@
+{
+  "name": "json-formatter-mayn",
+  "displayName": "JSON格式化",
+  "description": "可视化 JSON 格式化工具 - 左边输入，右边实时预览，支持格式化、压缩、校验、类型推断、排序Key、添加/去除转义",
+  "version": "1.0.1",
+  "publisher": "JSONFormatting",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Formatters",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "json",
+    "format",
+    "beautify",
+    "minify",
+    "validate",
+    "sort",
+    "visual"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "jsonFormatter.open",
+        "title": "JSON格式化: 打开格式化工具"
+      }
+    ],
+    "keybindings": [
+      {
+        "command": "jsonFormatter.open",
+        "key": "ctrl+shift+alt+f"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.3.3"
+  }
+}
