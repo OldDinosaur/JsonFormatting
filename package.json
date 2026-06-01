@@ -5,6 +5,10 @@
   "version": "1.0.1",
   "publisher": "JSONFormatting",
   "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/OldDinosaur/JsonFormatting.git"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
