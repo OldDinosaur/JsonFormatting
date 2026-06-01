@@ -2,7 +2,7 @@
   "name": "json-formatter-mayn",
   "displayName": "JSON格式化",
   "description": "可视化 JSON 格式化工具 - 左边输入，右边实时预览，支持格式化、压缩、校验、类型推断、排序Key、添加/去除转义",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "JSONFormatting",
   "icon": "icon.png",
   "repository": {
